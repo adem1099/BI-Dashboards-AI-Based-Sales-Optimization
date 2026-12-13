@@ -1,0 +1,198 @@
+Produit_ID,Nom_Produit,Categorie,Sous_Categorie,Marque,Prix_EUR,Quantite_Totale_Vendue,CA_Net_Produit
+P123,"Tablettes Étranger",Électronique,Tablettes,"Pineau S.A.",1269.03,54,12753.77
+P152,"Claviers Animer",Informatique,Claviers,Bruneau,1596.87,27,11417.63
+P077,"Écrans Réclamer",Informatique,Écrans,Raymond,1928.82,34,10319.18
+P158,"Écrans Port",Informatique,Écrans,"Lesage SARL",1688.32,28,10045.50
+P070,"PC Respecter",Informatique,PC,Bertin,1774.69,25,9139.65
+P102,"Tablettes Sec",Électronique,Tablettes,Barre,729.88,70,9087.01
+P018,"Écrans Travail",Informatique,Écrans,Boutin,1048.54,48,8126.19
+P114,"Téléphones Toit",Électronique,Téléphones,"Jacquet S.A.S.",1434.50,38,7889.75
+P176,"Claviers Vers",Informatique,Claviers,"Olivier Fabre et Fils",1123.30,36,7469.94
+P085,"Écrans Suite",Informatique,Écrans,Renard,1181.30,46,7383.12
+P073,"PC Heure",Informatique,PC,"Petit S.A.R.L.",1651.51,32,7184.06
+P108,"Meubles Immense",Maison,Meubles,Grenier,981.11,53,6965.88
+P150,"Décoration L'un",Maison,Décoration,"Seguin Seguin et Fils",601.93,72,6380.47
+P137,"PC Poids",Informatique,PC,"Perrier SARL",1503.35,23,6163.74
+P169,"Claviers Politique",Informatique,Claviers,"Blot Ollivier et Fils",1146.59,45,5790.29
+P098,"Vaisselle Importer",Maison,Vaisselle,Muller,756.74,57,5789.06
+P173,"Écrans Indiquer",Informatique,Écrans,Boutin,1065.66,28,5168.44
+P168,"Téléphones Profondément",Électronique,Téléphones,"Clément Guillot et Fils",1465.09,35,5127.81
+P170,"PC Pareil",Informatique,PC,"Morin SARL",976.75,37,4737.24
+P001,"Téléphones Supporter",Électronique,Téléphones,"Laurent et Fils",1164.02,20,4714.29
+P036,"Casques Supérieur",Électronique,Casques,"Brunet Besson S.A.",920.10,41,4692.50
+P155,"Meubles Sein",Maison,Meubles,"Moreno SA",479.32,50,4601.46
+P037,"Casques Quelque",Électronique,Casques,"Joseph SARL",1020.43,27,4591.94
+P042,"Téléphones Nord",Électronique,Téléphones,"Gimenez Faivre et Fils",723.41,34,4557.47
+P002,"Casques Été",Électronique,Casques,"Joly Gallet SA",1162.87,39,4535.18
+P091,"Vaisselle Écouter",Maison,Vaisselle,"Martineau Henry SARL",888.41,26,4264.37
+P111,"Claviers Regard",Informatique,Claviers,"Bailly SARL",721.01,24,4181.86
+P128,"Tablettes Poésie",Électronique,Tablettes,"Paris Besnard SA",1306.24,24,4179.97
+P097,"Jouets Énergie",Jeux,Jouets,"Delmas S.A.",449.12,52,4176.82
+P117,"Écrans Court",Informatique,Écrans,"Lambert S.A.",1253.77,27,3949.37
+P103,"Téléphones Oncle",Électronique,Téléphones,"Collin S.A.S.",1282.76,21,3848.28
+P055,"Meubles Chien",Maison,Meubles,"Olivier Aubert S.A.S.",678.26,39,3798.24
+P197,"Téléphones Enfin",Électronique,Téléphones,"Da Costa Blanchard SA",695.77,39,3757.15
+P120,"Casques Ministre",Électronique,Casques,"Caron Bègue et Fils",1097.80,24,3732.52
+P138,"Téléphones Type",Électronique,Téléphones,Ramos,585.12,35,3686.27
+P058,"Téléphones Autorité",Électronique,Téléphones,"Morin S.A.",680.39,36,3674.12
+P041,"Vaisselle Dégager",Maison,Vaisselle,Evrard,435.11,41,3589.65
+P175,"Tablettes Comme",Électronique,Tablettes,"Gomes Mathieu et Fils",1143.87,15,3546.00
+P063,"Casques Gauche",Électronique,Casques,"Boyer Delorme et Fils",750.65,29,3452.99
+P089,"Téléphones Couvrir",Électronique,Téléphones,Rodriguez,1074.63,28,3331.35
+P134,"Décoration Rouler",Maison,Décoration,"Salmon S.A.S.",540.30,47,3241.80
+P140,"Jouets Satisfaire",Jeux,Jouets,"Perez et Fils",350.22,68,3239.54
+P031,"Casques Permettre",Électronique,Casques,Lenoir,831.79,35,3160.81
+P193,"Vaisselle Perte",Maison,Vaisselle,David,673.50,40,3098.10
+P059,"Jeux de société Monter",Jeux,"Jeux de société",Leduc,266.83,58,3001.84
+P145,"PC Peser",Informatique,PC,"Bouvet S.A.S.",1160.34,23,2958.87
+P093,"Tablettes Angoisse",Électronique,Tablettes,"Gallet Le Roux S.A.R.L.",484.49,38,2882.71
+P139,"Casques Père",Électronique,Casques,"Loiseau Joubert SA",894.38,23,2862.03
+P143,"Téléphones Parvenir",Électronique,Téléphones,Marques,720.92,37,2811.59
+P106,"Meubles Inconnu",Maison,Meubles,Dupré,287.48,58,2687.94
+P118,"Claviers Sien",Informatique,Claviers,"Pineau S.A.R.L.",305.39,49,2672.17
+P144,"PC Fleur",Informatique,PC,Fleury,475.94,24,2593.88
+P153,"Meubles Maître",Maison,Meubles,Auger,553.67,32,2574.57
+P032,"Écrans Un",Informatique,Écrans,"Normand S.A.S.",1003.04,28,2507.61
+P172,"Vaisselle Phrase",Maison,Vaisselle,Lamy,258.86,64,2355.62
+P101,"PC Roman",Informatique,PC,Morel,539.40,23,2346.39
+P113,"Consoles Ouvrir",Jeux,Consoles,"Gros Reynaud et Fils",499.95,39,2249.77
+P125,"Jeux de société Signifier",Jeux,"Jeux de société",Lévy,388.45,25,2233.59
+P069,"Jouets Calmer",Jeux,Jouets,Descamps,487.05,32,2216.08
+P161,"Meubles Plutôt",Maison,Meubles,Nguyen,480.61,30,2210.81
+P060,"Téléphones Mode",Électronique,Téléphones,"Gaillard S.A.R.L.",543.81,22,2202.43
+P004,"Consoles Appeler",Jeux,Consoles,"Carpentier S.A.",359.43,46,2192.52
+P195,"Jouets Boire",Jeux,Jouets,"Aubry Toussaint S.A.S.",321.27,37,2184.64
+P162,"Téléphones Fer",Électronique,Téléphones,Moulin,628.74,21,2106.28
+P094,"Casques Étouffer",Électronique,Casques,Leroux,523.96,32,2069.64
+P071,"Décoration Transformer",Maison,Décoration,Dupuis,866.78,20,2036.95
+P199,"Casques Franchir",Électronique,Casques,Denis,1324.59,16,1986.88
+P046,"Téléphones Inutile",Électronique,Téléphones,"Pruvost S.A.S.",416.20,47,1976.95
+P040,"Claviers Blanc",Informatique,Claviers,"Rodriguez Delmas S.A.R.L.",1634.24,8,1961.09
+P006,"Écrans Visite",Informatique,Écrans,Vasseur,902.97,20,1941.38
+P110,"Claviers Trouver",Informatique,Claviers,"Chauvet Colas SARL",445.29,23,1914.74
+P132,"Vaisselle Morceau",Maison,Vaisselle,Allard,797.07,12,1912.96
+P190,"Écrans Échapper",Informatique,Écrans,"Aubry Peltier SA",882.90,33,1854.09
+P087,"Vaisselle Ci",Maison,Vaisselle,"Blot S.A.",453.32,21,1835.95
+P131,"Vaisselle Mariage",Maison,Vaisselle,"Munoz Benoit SA",564.07,21,1805.02
+P020,"Jouets Quitter",Jeux,Jouets,"Goncalves Pinto S.A.R.L.",449.42,33,1752.73
+P010,"Consoles Marchand",Jeux,Consoles,"Pelletier SARL",353.76,18,1698.05
+P184,"Vaisselle Miser",Maison,Vaisselle,Legrand,351.79,25,1688.59
+P183,"Claviers Événement",Informatique,Claviers,Noël,508.88,24,1653.86
+P003,"Téléphones Reculer",Électronique,Téléphones,"Maury S.A.R.L.",321.80,29,1576.82
+P133,"Décoration Ne",Maison,Décoration,"Leclerc S.A.R.L.",258.44,29,1550.64
+P095,"Claviers Cheveu",Informatique,Claviers,Morel,396.84,21,1527.84
+P096,"Décoration Endroit",Maison,Décoration,"Jacques Marty SARL",818.71,19,1514.61
+P023,"Vaisselle Besoin",Maison,Vaisselle,"Duhamel Wagner SARL",603.97,15,1419.33
+P166,"Jouets Effet",Jeux,Jouets,Poirier,314.58,33,1415.60
+P043,"PC Drame",Informatique,PC,Alexandre,461.40,22,1384.20
+P047,"Meubles Saison",Maison,Meubles,"Robert Guérin et Fils",181.34,40,1360.05
+P180,"Décoration Fruit",Maison,Décoration,"Diaz Chrétien S.A.R.L.",796.55,15,1354.13
+P099,"Jouets Large",Jeux,Jouets,Potier,315.24,23,1308.26
+P119,"Jeux de société Riche",Jeux,"Jeux de société","Wagner Grenier S.A.R.L.",454.47,13,1249.79
+P191,"PC Esprit",Informatique,PC,"Courtois Sanchez S.A.",250.04,22,1200.19
+P147,"Lunettes Apprendre",Accessoires,Lunettes,"Bourgeois Lefebvre S.A.S.",128.00,52,1171.20
+P028,"Écrans Conversation",Informatique,Écrans,Robin,554.38,26,1164.19
+P198,"Sacs Dehors",Accessoires,Sacs,Valentin,195.81,46,1155.28
+P141,"Téléphones Content",Électronique,Téléphones,Vidal,946.28,20,1135.54
+P142,"Sacs Facile",Accessoires,Sacs,Millet,193.44,39,1121.95
+P136,"Casques Noir",Électronique,Casques,"Coulon Vasseur SARL",450.36,32,1103.38
+P026,"Lunettes Rappeler",Accessoires,Lunettes,Letellier,154.77,36,1098.86
+P052,"Claviers Cerveau",Informatique,Claviers,"Delmas S.A.R.L.",327.78,32,1081.67
+P148,"Écrans Espèce",Informatique,Écrans,"Reynaud Laroche SA",500.95,16,1026.94
+P157,"Décoration Blanc",Maison,Décoration,Richard,335.88,26,974.05
+P009,"Meubles D'abord",Maison,Meubles,"Ledoux Marques SA",561.00,14,953.70
+P061,"Montres Mémoire",Accessoires,Montres,"De Sousa",124.92,52,949.39
+P127,"Claviers Étoile",Informatique,Claviers,Gosselin,1182.71,4,946.17
+P124,"Décoration Traîner",Maison,Décoration,Faivre,169.93,36,943.12
+P024,"Consoles Terrible",Jeux,Consoles,Delaunay,341.74,19,939.79
+P115,"Consoles Souvenir",Jeux,Consoles,Morin,123.08,36,923.09
+P082,"Jouets Politique",Jeux,Jouets,Roux,333.38,13,916.79
+P126,"Sacs D'autres",Accessoires,Sacs,Lebreton,167.84,31,897.94
+P083,"Jouets Spectacle",Jeux,Jouets,Baron,335.11,14,871.28
+P107,"Lunettes Glace",Accessoires,Lunettes,Martineau,139.04,33,869.00
+P154,"PC Briller",Informatique,PC,"Henry Grenier SARL",213.31,25,863.91
+P188,"Meubles Page",Maison,Meubles,Pruvost,203.03,25,852.73
+P078,"Jouets Que",Jeux,Jouets,"Martineau S.A.S.",176.12,22,845.37
+P088,"Écrans Arracher",Informatique,Écrans,Guillon,261.11,22,822.49
+P065,"Jeux de société Rouler",Jeux,"Jeux de société",Gaudin,216.71,20,801.83
+P122,"Lunettes Vieux",Accessoires,Lunettes,Girard,91.39,53,785.97
+P049,"PC Problème",Informatique,PC,"Lopes Laroche S.A.R.L.",192.48,27,760.30
+P029,"Jouets Chiffre",Jeux,Jouets,"Techer Leroux et Fils",246.86,12,715.90
+P033,"Jeux de société Sur",Jeux,"Jeux de société",Marie,214.45,19,696.96
+P185,"Lunettes Soumettre",Accessoires,Lunettes,"Fernandes S.A.",173.28,27,693.12
+P160,"Jeux de société Temps",Jeux,"Jeux de société",Chauvet,223.90,22,671.69
+P074,"PC Résistance",Informatique,PC,"Legrand S.A.S.",144.96,22,659.57
+P105,"Vaisselle Proposer",Maison,Vaisselle,"Marchal Perret SA",547.46,15,656.95
+P022,"Écrans Appuyer",Informatique,Écrans,Maréchal,403.97,10,646.35
+P116,"Consoles Trente",Jeux,Consoles,Jean,235.19,33,635.01
+P177,"Vaisselle Fixe",Maison,Vaisselle,Roussel,252.94,30,619.70
+P064,"Sacs Bas",Accessoires,Sacs,Boyer,131.05,25,615.93
+P051,"Casques Étage",Électronique,Casques,Cordier,304.14,30,577.86
+P092,"Vaisselle Monter",Maison,Vaisselle,"Gomez Goncalves S.A.",259.10,16,570.01
+P076,"Jouets Billet",Jeux,Jouets,"Lemaître Jacquet S.A.",469.92,10,563.90
+P075,"Sacs Président",Accessoires,Sacs,Payet,193.71,11,542.39
+P171,"Décoration Mon",Maison,Décoration,"Schneider Dupré S.A.S.",306.02,7,535.53
+P072,"Écrans Mien",Informatique,Écrans,"Leconte Imbert SARL",305.38,21,534.41
+P056,"Téléphones Côté",Électronique,Téléphones,Vidal,230.77,21,530.77
+P011,"Sacs Fatigue",Accessoires,Sacs,"Chauveau S.A.R.L.",172.51,26,517.52
+P165,"Jouets Pour",Jeux,Jouets,Vidal,209.56,18,502.94
+P039,"Écrans Avoir",Informatique,Écrans,"Duhamel Chevalier SA",101.90,29,499.30
+P112,"Montres Observer",Accessoires,Montres,Turpin,57.93,44,492.41
+P135,"Lunettes Plaindre",Accessoires,Lunettes,"Benard SARL",96.21,37,490.68
+P100,"Sacs Inquiéter",Accessoires,Sacs,"Ferreira SARL",61.63,49,480.71
+P182,"Tablettes Oui",Électronique,Tablettes,Gonzalez,95.59,28,444.50
+P194,"Lunettes Français",Accessoires,Lunettes,Boutin,113.85,23,444.01
+P084,"Consoles Accent",Jeux,Consoles,Pires,99.96,32,414.83
+P027,"Lunettes Obéir",Accessoires,Lunettes,Étienne,106.46,18,409.86
+P066,"Écrans Dans",Informatique,Écrans,"Grégoire SA",168.45,22,387.45
+P057,"Casques Peau",Électronique,Casques,"Sanchez Pichon S.A.S.",477.10,11,381.68
+P163,"Décoration Foi",Maison,Décoration,Berger,55.96,42,380.53
+P068,"Sacs Commander",Accessoires,Sacs,"Delorme Valentin SA",139.59,29,376.90
+P012,"Montres Complet",Accessoires,Montres,Chevalier,130.78,24,366.19
+P174,"Montres Feuille",Accessoires,Montres,Deschamps,74.58,28,365.45
+P044,"Claviers Témoin",Informatique,Claviers,Navarro,978.99,8,342.65
+P196,"Vaisselle Douceur",Maison,Vaisselle,Noël,215.23,17,333.61
+P015,"Vaisselle François",Maison,Vaisselle,"Rey SA",82.52,20,330.08
+P054,"Sacs Trésor",Accessoires,Sacs,"Bonnet S.A.R.L.",137.25,13,329.40
+P200,"Jeux de société Vérité",Jeux,"Jeux de société",Bonnin,72.76,39,323.79
+P104,"Jouets Exemple",Jeux,Jouets,"Neveu S.A.R.L.",69.92,37,318.14
+P008,"Jouets Vin",Jeux,Jouets,Leblanc,404.53,8,303.40
+P189,"Sacs Grand",Accessoires,Sacs,"Bourdon et Fils",65.74,25,289.25
+P192,"Décoration Mort",Maison,Décoration,Lagarde,160.26,33,288.47
+P187,"Écrans Nécessaire",Informatique,Écrans,"Diallo Barbe S.A.R.L.",78.80,25,279.74
+P178,"Jouets Garder",Jeux,Jouets,"Alves Colin SARL",120.61,9,271.37
+P048,"Montres Baisser",Accessoires,Montres,"Mercier David SARL",64.20,26,269.64
+P035,"Jouets Préférer",Jeux,Jouets,"Guillou Gautier et Fils",64.90,33,259.59
+P186,"Décoration Grâce",Maison,Décoration,"Menard SA",55.18,17,259.35
+P005,"Claviers Semblable",Informatique,Claviers,"Guilbert S.A.",1219.60,10,243.92
+P146,"Jouets Juste",Jeux,Jouets,"Delahaye Muller et Fils",228.00,14,239.40
+P179,"Lunettes Voler",Accessoires,Lunettes,"Paris Lambert SA",28.96,42,237.48
+P109,"Jeux de société Remplacer",Jeux,"Jeux de société","Olivier De Oliveira et Fils",333.18,10,233.23
+P164,"Sacs Retourner",Accessoires,Sacs,Marques,194.34,23,223.49
+P034,"Montres Oiseau",Accessoires,Montres,"De Sousa Bernard et Fils",199.08,35,218.99
+P086,"Montres Relever",Accessoires,Montres,Guilbert,49.93,19,209.70
+P013,"Sacs Fumée",Accessoires,Sacs,Verdier,137.33,20,205.99
+P121,"Lunettes Cher",Accessoires,Lunettes,Vasseur,124.08,12,204.73
+P014,"Jeux de société Voilà",Jeux,"Jeux de société","Lambert et Fils",89.71,19,197.36
+P053,"Jeux de société Note",Jeux,"Jeux de société",Bigot,24.67,47,181.31
+P080,"Sacs Chercher",Accessoires,Sacs,"Maillard Carre S.A.S.",144.67,19,180.84
+P149,"PC Empêcher",Informatique,PC,Bonnin,1148.79,13,172.32
+P025,"Sacs Patron",Accessoires,Sacs,"Aubry Joly S.A.",65.77,18,128.26
+P081,"Montres Jeune",Accessoires,Montres,"Torres Couturier SARL",23.30,31,128.15
+P151,"Lunettes Décrire",Accessoires,Lunettes,Nicolas,63.72,8,111.51
+P067,"Meubles Billet",Maison,Meubles,"Parent S.A.",60.99,16,109.78
+P019,"Claviers Te",Informatique,Claviers,"Raynaud et Fils",365.30,3,109.59
+P017,"Vaisselle Déclarer",Maison,Vaisselle,Monnier,24.61,25,92.29
+P167,"Lunettes Fois",Accessoires,Lunettes,Berthelot,34.89,32,88.97
+P181,"Meubles Âge",Maison,Meubles,Lelièvre,41.68,11,87.53
+P016,"Sacs Fleur",Accessoires,Sacs,Bousquet,53.52,20,85.63
+P038,"Sacs Allumer",Accessoires,Sacs,"Étienne SARL",107.69,4,75.38
+P062,"Lunettes Nord",Accessoires,Lunettes,Meyer,29.82,27,71.58
+P030,"Sacs Sec",Accessoires,Sacs,"Collin S.A.R.L.",21.01,21,66.17
+P050,"Sacs Rapport",Accessoires,Sacs,"Ramos Masse S.A.S.",19.53,35,53.71
+P007,"Sacs Salle",Accessoires,Sacs,Robert,27.62,10,49.71
+P159,"Lunettes Pauvre",Accessoires,Lunettes,"Gay Schmitt et Fils",17.64,23,45.87
+P156,"Lunettes Qui",Accessoires,Lunettes,Peltier,112.60,23,39.41
+P090,"PC Guère",Informatique,PC,Fournier,54.46,7,38.12
+P045,"Décoration Part",Maison,Décoration,"Hoarau S.A.",115.95,19,17.39
+P129,"Montres Envoyer",Accessoires,Montres,Daniel,74.66,9,0.00

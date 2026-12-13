@@ -1,0 +1,11 @@
+﻿Produit_ID,Nom_Produit,Categorie,Sous_Categorie,Marque,Score_Content,Score_Collaboratif,Note_Moyenne,Sentiment_Moyen,Score_Final
+P133,Décoration Ne,Maison,Décoration,Leclerc S.A.R.L.,0.5674,0.0,2.5,0.0,0.4155
+P124,Décoration Traîner,Maison,Décoration,Faivre,0.4987,0.0,2.5,0.0,0.3742
+P134,Décoration Rouler,Maison,Décoration,Salmon S.A.S.,0.4987,0.0,2.5,0.0,0.3742
+P157,Décoration Blanc,Maison,Décoration,Richard,0.4987,0.0,2.5,0.0,0.3742
+P171,Décoration Mon,Maison,Décoration,Schneider Dupré S.A.S.,0.4987,0.0,2.5,0.0,0.3742
+P192,Décoration Mort,Maison,Décoration,Lagarde,0.4897,0.0,2.5,0.0,0.3688
+P045,Décoration Part,Maison,Décoration,Hoarau S.A.,0.4897,0.0,2.5,0.0,0.3688
+P163,Décoration Foi,Maison,Décoration,Berger,0.4897,0.0,2.5,0.0,0.3688
+P186,Décoration Grâce,Maison,Décoration,Menard SA,0.4681,0.0,2.5,0.0,0.3559
+P180,Décoration Fruit,Maison,Décoration,Diaz Chrétien S.A.R.L.,0.4371,0.0,2.5,0.0,0.3373
